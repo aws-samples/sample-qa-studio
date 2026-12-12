@@ -24,7 +24,7 @@
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^6.0.1",
     "aws-cdk": "2.1144.0",
-    "aws-cdk-lib": "2.272.0",
+    "aws-cdk-lib": "2.278.0",
     "constructs": "^10.6.0",
     "eslint": "^9.39.4",
     "eslint-plugin-react-hooks": "^7.0.1",
@@ -33,7 +33,7 @@
     "tailwindcss": "^4.2.2",
     "ts-node": "^10.9.2",
     "typescript": "~6.0.2",
-    "typescript-eslint": "^8.58.0",
+    "typescript-eslint": "^8.75.0",
     "vite": "8.0.16"
   }
 }
